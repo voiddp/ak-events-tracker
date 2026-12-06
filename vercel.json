@@ -14,5 +14,6 @@
       "schedule": "0 18 * * *",
       "path": "/api/cron/updateData",
       "requestMethod": "GET"
-    },
+    }
+  }
 }
