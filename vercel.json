@@ -9,10 +9,10 @@
   "github": {
     "silent": true
   },
-  "crons": [
-    {
+  "schedules": {
+    "update-data": {
+      "schedule": "0 18 * * *",
       "path": "/api/cron/updateData",
-      "schedule": "0 18 * * *"
-    }
-  ]
+      "requestMethod": "GET"
+    },
 }
