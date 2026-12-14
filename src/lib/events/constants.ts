@@ -1,4 +1,4 @@
-itexport const IS_START_MONTH_SHIFT: number = -1
+export const IS_START_MONTH_SHIFT: number = -1
 
 export const ANIHILATIONS_START_DAYS_SHIFT: number = 6
 
